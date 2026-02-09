@@ -1,0 +1,9 @@
+include: package:flutter_lints/flutter.yaml
+
+formatter:
+  page_width: 100
+  
+linter:
+  rules:
+    # Prefer max line length 180; disable the default 80-char limit.
+    lines_longer_than_80_chars: false
